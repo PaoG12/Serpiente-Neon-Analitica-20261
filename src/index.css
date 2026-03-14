@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-purple: #bc13fe;
+  --color-neon-fuchsia: #ff00ff;
+  --color-neon-bg: #0a0a0c;
+}
+
+@layer base {
+  body {
+    @apply bg-neon-bg text-white overflow-hidden;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+.neon-border-purple {
+  box-shadow: 0 0 5px #bc13fe, 0 0 20px #bc13fe;
+  border: 2px solid #bc13fe;
+}
+
+.neon-border-fuchsia {
+  box-shadow: 0 0 5px #ff00ff, 0 0 20px #ff00ff;
+  border: 2px solid #ff00ff;
+}
+
+.neon-text-purple {
+  text-shadow: 0 0 5px #bc13fe, 0 0 10px #bc13fe;
+}
+
+.neon-text-fuchsia {
+  text-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff;
+}
+
+.neon-glow-purple {
+  filter: drop-shadow(0 0 8px #bc13fe);
+}
+
+.neon-glow-fuchsia {
+  filter: drop-shadow(0 0 8px #ff00ff);
+}
